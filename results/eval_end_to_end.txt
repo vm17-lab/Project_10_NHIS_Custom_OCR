@@ -1,0 +1,11 @@
+
+=== Evaluation: End-to-end (YOLOv5 boxes) ===
+Reports: 4   Test rows: 28
+Patient Name     similarity  98.8%   exact  75.0%
+Test Name        similarity  99.3%   exact  85.7%
+Unit             similarity  90.3%   exact  64.3%
+Reference Value  similarity  97.6%   exact  92.9%
+Value            similarity 100.0%   exact 100.0%
+OVERALL (4 cols) similarity  96.8%   exact  85.7%
+
+Predictions saved -> results/eval_output.csv

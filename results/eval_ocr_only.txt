@@ -1,0 +1,11 @@
+
+=== Evaluation: OCR-only (hand-labelled boxes) ===
+Reports: 4   Test rows: 28
+Patient Name     similarity 100.0%   exact 100.0%
+Test Name        similarity  99.4%   exact  82.1%
+Unit             similarity  87.7%   exact  60.7%
+Reference Value  similarity  89.2%   exact  82.1%
+Value            similarity 100.0%   exact 100.0%
+OVERALL (4 cols) similarity  94.1%   exact  81.2%
+
+Predictions saved -> results/ocr_only_output.csv
